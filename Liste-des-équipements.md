@@ -2,7 +2,9 @@
 
 ## Armes
 Les armes servent à attaquer directement l'adversaire. Elles infligent des **dommages**, ont une **portée** indiquant la distance à laquelle elles sont effectives, et une **cadence** représentant la vitesse d'attaque. Certaines ont des capacités qui leur sont propres.
+
 _Proposition : à la manière du premier jeu_ The Witcher _, un deuxième coup porté au bon moment (par exemple juste avant que le premier coup ne se termine) pourrait lancer une combo, c'est à dire un enchaînement de coup plus rapide que deux attaques successives normales. Le nombre de coup pouvant être enchaîné de la sorte dépendrait de l'arme._
+
 * Épée : l'épée frappe devant le personnage en un court arc de cercle. C'est l'arme de base, fournie au début d'une partie. Si il est précisé qu'une arme fait "plus de dommages" ou est "moins rapide" par la suite, c'est toujours en référence à l'épée.
 * Rapière : attaque en ligne droite suivant l'orientation du personnage, et avance un peu le personnage dans cette direction. La rapière inflige moins de dommage, mais a une bonne cadence et perce l'armure si la cible en possède (voir Ennemis).
 * Dague : attaque devant soi en ligne droite, très très peu de portée, très peu de dommages, mais une excellente cadence.
