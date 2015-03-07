@@ -6,9 +6,17 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 
 ##Gameplay
 
+###Déroulement d'une partie
+* A chaque nouvelle partie, une nouvelle tour est générée, avec son prix à aller récupérer tout en haut, qui est choisi aléatoirement.
+* Les tours sont séparées en étages, eux même générés aléatoirement, selon un thème.
+* Tous les 5 étages franchis, le joueur doit affronter un boss (voir **Ennemis**), puis le thème change et la difficulté augmente (voir **difficulté**).
+* Un thème défini quels ennemis vont être générés dans l'étage.
+
 ###Caméra
 * Monjam #1 est en vu top-down : la caméra est placée au dessus des niveau, et regarde directement sous elle, suivant une trajectoire perpendiculaire au sol.
 * La caméra suit un point se situant le personnage et le réticule de visé (voir **Contrôle**).
+
+###Difficulté
 
 ###Personnage Joueur
 * Le personnage contrôlé par le joueur peut s'orienter, se déplacer, ramasser ou utiliser un équipement.
@@ -48,3 +56,20 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 ###Armures
 * Les armures possèdent une résistance, qui indique le nombre de coups qu'une armure peut recevoir avant d'être détruite.
 * Une armure détruite est automatiquement déséquipée, et disparaît du jeu.
+
+###Ennemis
+
+####Généralités
+* Les ennemis sont des personnages non-joueurs qui vont tenter de tuer ce dernier.
+* Il sont représenté par des **points de vie**, une **armure**, des **capacités** et un **comportement**.
+* Les points de vie indiquent combien de dégâts un ennemi peut recevoir avant de succomber. Lorsqu'un ennemi reçois des dommages, ceux-ci sont soustrait à ses points de vie, s'ils atteignent 0, il est mort.
+* Un ennemi mort reste en jeu sous forme de cadavre.
+* La valeur d'armure d'un ennemi est retranchée à tous les dommages qu'il reçoit.
+* Les capacités d'un ennemis sont les actions qu'il est capable de faire et leurs caractéristiques : attaquer avec une épée, lancer un sort de boule de feu, fuir en courant, etc.
+* Le comportement défini quelles actions l'ennemi va entreprendre et dans quelles circonstances.
+
+####Catégories
+Il existe trois catégories d'ennemis, représentant leur rareté et leur puissance.
+* Les ennemis **commun** sont ceux que le joueur croisera le plus. Il en existe de toute les sortent, et ce sont eux qui font le gros des troupes peuplant le donjon. Bien qu'ils varient grandement dans leurs caractéristiques, ils sont généralement assez faibles et ne représentent aucun danger seuls.
+* Les ennemis **spéciaux** apparaissent plus rarement, mais sont plus forts que les ennemis communs. Ils représentent un défis même seuls, mais apparaissent souvent au milieu d'ennemis communs.
+* Les **boss** sont des ennemis particulièrement fort, apparaissant presque toujours seul, très résistant et aux capacités uniques. Les boss apparaissent une fois tous les 5 étages, et il est nécessaire de les affronter pour continuer. 
