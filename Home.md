@@ -43,7 +43,7 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 * Les équipements sont des objets que le joueur emporte avec lui dans le donjon.
 * Ils ne sont pas gardés entre les parties.
 * Les équipement sont des objets utilisable, ayant des effets qui leur sont propre. Pour les utiliser, voir **Contrôles**.
-* Voir la **Liste des équipements**.
+* Voir la [Liste des équipements](https://github.com/sebtoun/monjam/wiki/Liste-des-%C3%A9quipements).
 
 ###Armures
 * Les armures possèdent une résistance, qui indique le nombre de coups qu'une armure peut recevoir avant d'être détruite.
