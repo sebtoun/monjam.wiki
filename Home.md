@@ -11,7 +11,7 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 * La caméra suit un point se situant le personnage et le réticule de visé (voir **Contrôle**).
 
 ###Personnage Joueur
-*Le personnage contrôlé par le joueur peut s'orienter, se déplacer, ramasser ou utiliser un équipement.
+* Le personnage contrôlé par le joueur peut s'orienter, se déplacer, ramasser ou utiliser un équipement.
 * Le joueur peut choisir la direction à laquelle son personnage fait face.
 * Le déplacement se fait dans toutes les direction, et est limité par le décor et les ennemis. Se déplacer dans la direction opposée à celle à laquelle le personnage fait face est moins rapide qu'avancer dans cette direction.
 * Le joueur peut ramasser des équipements (voir **Équipement**).
