@@ -19,13 +19,13 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 * Pour passer d'un étage à l'autre, le joueur doit trouver une clef et ouvrir la porte correspondante.
 * La clef est détenue par un ennemi spécial, sauf pour le dernier étage d'un thème, dans lequel la clef est détenue par le boss.
 
-###Caméra
-* Monjam #1 est en vu top-down : la caméra est placée au dessus des niveau, et regarde directement sous elle, suivant une trajectoire perpendiculaire au sol.
-* La caméra suit un point se situant le personnage et le réticule de visé (voir **Contrôle**).
-
 ###Difficulté
 * la difficulté influe la génération des étages.
 * Plus la difficulté est grande, plus il y aura d'ennemis, et plus la proportions de spéciaux par rapport aux commun sera grande.
+
+###Caméra
+* Monjam #1 est en vu top-down : la caméra est placée au dessus des niveau, et regarde directement sous elle, suivant une trajectoire perpendiculaire au sol.
+* La caméra suit un point se situant le personnage et le réticule de visé (voir **Contrôle**).
 
 ###Personnage Joueur
 * Le personnage contrôlé par le joueur peut s'orienter, se déplacer, ramasser ou utiliser un équipement.
