@@ -24,6 +24,8 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 * La caméra suit un point se situant le personnage et le réticule de visé (voir **Contrôle**).
 
 ###Difficulté
+* la difficulté influe la génération des étages.
+* Plus la difficulté est grande, plus il y aura d'ennemis, et plus la proportions de spéciaux par rapport aux commun sera grande.
 
 ###Personnage Joueur
 * Le personnage contrôlé par le joueur peut s'orienter, se déplacer, ramasser ou utiliser un équipement.
