@@ -8,9 +8,16 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 
 ###Déroulement d'une partie
 * A chaque nouvelle partie, une nouvelle tour est générée, avec son prix à aller récupérer tout en haut, qui est choisi aléatoirement.
+* La taille de la tour (nombre d'étages), est choisie lors de la création d'une nouvelle partie. Plus la tour choisie est grande, plus les récompenses seront importantes.
 * Les tours sont séparées en étages, eux même générés aléatoirement, selon un thème.
 * Tous les 5 étages franchis, le joueur doit affronter un boss (voir **Ennemis**), puis le thème change et la difficulté augmente (voir **difficulté**).
-* Un thème défini quels ennemis vont être générés dans l'étage.
+
+###Étages
+* Tous les étages ont la même surface.
+* Un étage est généré aléatoirement : la disposition des pièces, mais aussi les ennemis et l'emplacement des coffres.
+* Le thème courant défini les règles de génération des étages : la proportion couloirs/pièces, la taille des pièce et les types d'ennemis rencontrés.
+* Pour passer d'un étage à l'autre, le joueur doit trouver une clef et ouvrir la porte correspondante.
+* La clef est détenue par un ennemi spécial, sauf pour le dernier étage d'un thème, dans lequel la clef est détenue par le boss.
 
 ###Caméra
 * Monjam #1 est en vu top-down : la caméra est placée au dessus des niveau, et regarde directement sous elle, suivant une trajectoire perpendiculaire au sol.
@@ -72,4 +79,10 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 Il existe trois catégories d'ennemis, représentant leur rareté et leur puissance.
 * Les ennemis **commun** sont ceux que le joueur croisera le plus. Il en existe de toute les sortent, et ce sont eux qui font le gros des troupes peuplant le donjon. Bien qu'ils varient grandement dans leurs caractéristiques, ils sont généralement assez faibles et ne représentent aucun danger seuls.
 * Les ennemis **spéciaux** apparaissent plus rarement, mais sont plus forts que les ennemis communs. Ils représentent un défis même seuls, mais apparaissent souvent au milieu d'ennemis communs.
-* Les **boss** sont des ennemis particulièrement fort, apparaissant presque toujours seul, très résistant et aux capacités uniques. Les boss apparaissent une fois tous les 5 étages, et il est nécessaire de les affronter pour continuer. 
+* Les **boss** sont des ennemis particulièrement fort, apparaissant presque toujours seul, très résistant et aux capacités uniques. Les boss apparaissent une fois tous les 5 étages, et il est nécessaire de les affronter pour continuer.
+
+##Produit minimum viable
+* Un niveau généré aléatoirement.
+* Un personnage joueur pouvant se déplacer tel que décrit dans ce document, utiliser deux équipement, en ramasser et mourir.
+* Une armure fonctionnelle.
+* Trois ennemis, un commun, un spécial et un boss; tous avec leurs capacités et comportements propre.
