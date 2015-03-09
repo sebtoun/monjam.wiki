@@ -73,7 +73,7 @@ Monjam #1 est un action/rogue-like dans lequel le joueur devra monter une tour �
 * Il sont représenté par des **points de vie**, une **armure**, des **capacités**, un **champ de vision** et un **comportement**.
 * Les points de vie indiquent combien de dégâts un ennemi peut recevoir avant de succomber. Lorsqu'un ennemi reçois des dommages, ceux-ci sont soustrait à ses points de vie, s'ils atteignent 0, il est mort.
 * Un ennemi mort reste en jeu sous forme de cadavre.
-* La valeur d'armure d'un ennemi est retranchée à tous les dommages qu'il reçoit.
+* Tout comme le joueur, les ennemis peuvent porter des armures. Tous les dégâts infligés à un ennemis sont d'abord retranchés à son armure, jusqu'à ce qu'il n'en ait plus.
 * Les capacités d'un ennemis sont les actions qu'il est capable de faire et leurs caractéristiques : attaquer avec une épée, lancer un sort de boule de feu, fuir en courant, etc.
 * Le comportement défini quelles actions l'ennemi va entreprendre et dans quelles circonstances.
 * Un ennemi prend "conscience" du joueur lorsque ce dernier entre dans son champ de vision. Le champ de vision détermine une distance minimum à laquelle le joueur doit être pour que l'ennemi puisse le voir, ainsi qu'un angle au delà duquel le joueur sera hors de vu.
