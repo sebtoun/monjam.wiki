@@ -84,7 +84,13 @@ Il existe trois catégories d'ennemis, représentant leur rareté et leur puissa
 * Les **boss** sont des ennemis particulièrement fort, apparaissant presque toujours seul, très résistant et aux capacités uniques. Les boss apparaissent une fois tous les 5 étages, et il est nécessaire de les affronter pour continuer.
 
 ##Produit minimum viable
-* Un niveau généré aléatoirement.
-* Un personnage joueur pouvant se déplacer tel que décrit dans ce document, utiliser deux équipement, en ramasser et mourir.
+* Cinq niveaux généré aléatoirement.
+* Un personnage joueur pouvant se déplacer tel que décrit dans ce document, pouvant utiliser deux équipement, pouvant en ramasser et pouvant mourir.
+* Les personnages, joueur et ennemis, doivent être animés.
+* Une texture de mur, une texture de sol.
 * Une armure fonctionnelle.
 * Trois ennemis, un commun, un spécial et un boss; tous avec leurs capacités et comportements propre.
+* 3 équipement fonctionnels
+** épée
+** bouclier
+** truc a distance, pas forcément combat direct
